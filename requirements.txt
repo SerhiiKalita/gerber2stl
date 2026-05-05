@@ -1,0 +1,6 @@
+crcmod
+matplotlib
+numpy
+svgwrite
+svglib
+typer

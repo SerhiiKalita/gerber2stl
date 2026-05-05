@@ -1,0 +1,40 @@
+{
+	"width": 11520,
+	"height": 5120,
+	"printerName": "ELEGOO Saturn 3 Ultra",
+	"printerType": "ELEGOO Saturn 3 Ultra",
+	"resinProfile": "New Script",
+	"xSize": 218.88,
+	"ySize": 122.88,
+	"zSize": 260,
+	"layerThickness": 0.05,
+
+
+	"turnOffTime": 0,
+	"bottomBeforeLiftTime": 0,
+	"bottomAfterLiftTime": 0,
+	"bottomAfterRetractTime": 1,
+	"bottomLiftTime": 0,
+	"afterLiftTime": 0,
+	"afterRetractTime": 1,
+
+	"bottomLiftLayers": 0,
+
+	"bottomLiftDistance": 3,
+	"bottomLiftSpeed": 600,
+	"liftDistance": 3,
+	"liftSpeed": 300,
+	"bottomRetractDistance": 5.5,
+	"bottomRetractSpeed": 320,
+	"retractDistance": 5.5,
+	"retractSpeed": 320,
+	"bottomSecondLiftDistance": 4,
+	"bottomSecondLiftSpeed": 320,
+	"secondLiftDistance": 4,
+	"secondLiftSpeed": 320,
+	"bottomSecondRetractDistance": 1.5,
+	"bottomSecondRetractSpeed": 90,
+	"secondRetractDistance": 1.5,
+	"secondRetractSpeed": 90,
+	"advanceMode": 0
+}
